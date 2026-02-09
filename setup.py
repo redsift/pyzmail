@@ -3,18 +3,11 @@
 # (c) alain.spineux@gmail.com
 # http://www.magiksys.net/pyzmail
 
+import os
 import sys
-from distribute_setup import use_setuptools
+import shutil
 
-use_setuptools()
-
-import sys, os, shutil
-
-try:
-    import setuptools
-    from setuptools import setup, find_packages
-except ImportError:
-    from distutils.core import setup
+from setuptools import setup, find_packages
 
 basename = "pyzmail"
 # retrieve $version
